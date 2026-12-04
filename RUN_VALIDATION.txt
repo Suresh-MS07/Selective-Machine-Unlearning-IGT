@@ -1,0 +1,15 @@
+Synthetic-data generation return code: 0
+Pytest return code: 0
+Demo experiment return code: 0
+
+Mentor repeated-simulation update:
+- Tests: 6 passed
+- Repeated simulation return code: 0
+- Checkpoints validated: 20, 40, 60, 80, 100
+- Modes validated: sharded/before-unlearning, unlearned
+- Tables validated: MSD, KL, NLL, Brier, transition Bhattacharyya,
+  transition JSD and transition Hellinger
+- Seed: 20260905
+
+Real participant data and results are intentionally not included in this repository.
+Synthetic demo results are only a software sanity check and are not research evidence.
